@@ -1,4 +1,4 @@
-CloudBees Docker Hub/Registry Notification
+Cloudbees Docker Hub/Registry Notification
 ================
 
 This plugin provides integration between 

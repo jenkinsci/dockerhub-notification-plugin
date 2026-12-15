@@ -38,7 +38,7 @@
     <version>${changelist}</version>
     <packaging>hpi</packaging>
 
-    <name>CloudBees Docker Hub/Registry Notification</name>
+    <name>Cloudbees Docker Hub/Registry Notification</name>
     <url>https://github.com/jenkinsci/${project.artifactId}-plugin</url>
 
     <properties>
